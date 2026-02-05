@@ -1,0 +1,15 @@
+available_frequencies
+available_governors
+cur_freq
+device
+governor
+max_freq
+min_freq
+name
+polling_interval
+power
+subsystem
+target_freq
+timer
+trans_stat
+uevent
